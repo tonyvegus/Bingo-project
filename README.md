@@ -149,3 +149,9 @@ jupyter lab            # หรือ jupyter notebook
 - `02_generate_cards.ipynb` ต้องมีโฟลเดอร์ `output/csv` และ `output/tex` อยู่ก่อนรัน (เซลล์สุดท้ายสร้าง `output/build` และ `output/pdf` ให้เอง)
 - ใน `random_number()` โหมดซ้ำได้ใช้ `randint(1, max)` เริ่มที่ 1 เสมอ ไม่ใช้ค่า `min` (ไม่มีผลตอนนี้เพราะ `min` = 1)
 - ไฟล์ `results/combined/*` ไม่ตรงกับการต่อไฟล์ `blocks_150` สองไฟล์แรก จึงไม่ควรใช้แทนกัน
+
+---
+
+## License
+
+MIT License – ใช้ แก้ไข แจกจ่ายได้อย่างอิสระ ดูรายละเอียดในไฟล์ [LICENSE](LICENSE)
