@@ -1,0 +1,15 @@
+{#- เทมเพลตหน้าการ์ดบิงโก 1 ใบ (เรนเดอร์ด้วย Jinja2 ใน 02_generate_cards.ipynb; ความเห็นแบบนี้ไม่ถูกส่งออกไปยัง .tex)
+    ตัวแปร: id = หมายเลขการ์ดที่พิมพ์มุมขวาบนเป็น "No. id"; data = รายการ 5 แถว แต่ละแถวมีคีย์ '1'..'5' (ตัวเลขในช่อง; X = ช่องฟรี)
+    ตารางใช้แพ็กเกจ easytable (สภาพแวดล้อม TAB) ช่องละ 2.5cm ตัวอักษร 30pt; \newpage ท้ายไฟล์ = 1 การ์ดต่อ 1 หน้า -#}\hspace{11cm} \Large No. {{ id }}
+\vspace{2cm}
+
+\begin{center}
+{\fontsize{30}{30}\selectfont 
+\begin{TAB}(e,2.5cm,2.5cm){|c|c|c|c|c|}{|c|c|c|c|c|} {% for row in data %}
+{{ row['1'] }} & {{ row['2'] }} & {{ row['3'] }} & {{ row['4'] }} & {{ row['5'] }} \\ {% endfor %}
+\end{TAB}
+}
+\end{center}
+\newpage
+
+

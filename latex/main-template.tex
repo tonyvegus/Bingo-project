@@ -1,0 +1,12 @@
+{#- เทมเพลตเอกสารหลักของแต่ละชุด (main_N.tex): กระดาษ A5 ขอบแคบ ใช้ fontspec/easytable ต้องคอมไพล์ด้วย xelatex
+    ตัวแปร: j = หมายเลขชุด; \input ดึงเนื้อหาการ์ด 500 ใบจาก content_j.tex ในโฟลเดอร์เดียวกัน (พาธ relative: ต้องคอมไพล์โดยมี working directory = output/tex) -#}\documentclass{article}
+\usepackage[a5paper,top=0.5in,bottom=0.05in,left=0.05in,right=0.05in]{geometry}
+\usepackage{fontspec}
+\usepackage[thinlines]{easytable}
+\pagestyle{empty}
+
+\begin{document}
+
+\input{content_{{ j }}.tex}
+
+\end{document}

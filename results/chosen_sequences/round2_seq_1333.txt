@@ -1,0 +1,42 @@
+1 14
+Already have:  0
+Page Bingo: []
+2 46
+Already have:  0
+Page Bingo: []
+3 33
+Already have:  0
+Page Bingo: []
+4 43
+Already have:  0
+Page Bingo: []
+5 25
+Already have:  0
+Page Bingo: []
+6 18
+Already have:  0
+Page Bingo: []
+7 23
+Already have:  0
+Page Bingo: []
+8 7
+Already have:  0
+Page Bingo: []
+9 24
+Already have:  0
+Page Bingo: []
+10 17
+Already have:  0
+Page Bingo: []
+11 12
+Already have:  0
+Page Bingo: []
+12 45
+Already have:  5
+Page Bingo: [204 233 239 240 257]
+13 40
+Already have:  6
+Page Bingo: [204 233 239 240 257 282]
+14 50
+Already have:  8
+Page Bingo: [164 204 233 239 240 257 260 282]

@@ -1,0 +1,18 @@
+1 13
+Already have:  0
+Page Bingo: []
+2 29
+Already have:  0
+Page Bingo: []
+3 23
+Already have:  0
+Page Bingo: []
+4 18
+Already have:  0
+Page Bingo: []
+5 39
+Already have:  1
+Page Bingo: [83]
+6 15
+Already have:  2
+Page Bingo: [64 83]

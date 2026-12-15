@@ -1,0 +1,57 @@
+1 49
+Already have:  0
+Page Bingo: 
+2 12
+Already have:  0
+Page Bingo: 
+3 25
+Already have:  0
+Page Bingo: 
+4 23
+Already have:  0
+Page Bingo: 
+5 20
+Already have:  1
+Page Bingo: 408
+6 2
+Already have:  1
+Page Bingo: 408
+7 44
+Already have:  1
+Page Bingo: 408
+8 18
+Already have:  1
+Page Bingo: 408
+9 3
+Already have:  1
+Page Bingo: 408
+10 7
+Already have:  1
+Page Bingo: 408
+11 9
+Already have:  1
+Page Bingo: 408
+12 28
+Already have:  2
+Page Bingo: 372 408
+13 21
+Already have:  3
+Page Bingo: 372 408 446
+14 45
+Already have:  5
+Page Bingo: 372 397 404 408 446
+15 11
+Already have:  6
+Page Bingo: 355 372 397 404 408 446
+16 1
+Already have:  7
+Page Bingo: 319 355 372 397 404 408 446
+17 5
+Already have:  10
+Page Bingo: 310 319 355 371 372 397 399 404 408 446
+18 24
+Already have:  13
+Page Bingo: 310 319 343 355 371 372 390 397 399 404 408 446 448
+19 36
+Already have:  19
+Page Bingo: 310 319 320 327 333 343 355 371 372 390 397 399 402 404 408 419 432 446 448
